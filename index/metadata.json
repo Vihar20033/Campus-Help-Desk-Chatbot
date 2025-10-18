@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "title": "Exam Registration",
+    "question": "When is the exam registration deadline?",
+    "answer": "The exam registration deadline is 2025-11-20. Please submit via the portal.",
+    "source": "Academic Calendar"
+  },
+  {
+    "id": 2,
+    "title": "Data Mining Timetable",
+    "question": "When is Data Mining class for BTech-CS semester 6?",
+    "answer": "Data Mining: Monday 09:00-10:00 in A-12 (Prof. A).",
+    "source": "BTech Timetable"
+  },
+  {
+    "id": 3,
+    "title": "Fees Office Hours",
+    "question": "Where can I pay the tuition fees?",
+    "answer": "Visit Fees Office (Block B, 2nd floor). Office hours: Mon-Fri 10:00-16:00.",
+    "source": "Fees Dept"
+  },
+  {
+    "id": 4,
+    "title": "Library Timing",
+    "question": "What are the library opening hours?",
+    "answer": "Library is open Mon-Sat 08:00-20:00. Closed on Sundays and public holidays.",
+    "source": "Library"
+  },
+  {
+    "id": 5,
+    "title": "Exam Syllabus",
+    "question": "Where can I find the syllabus for Algorithms course?",
+    "answer": "Syllabus for Algorithms is available on the course portal under 'Resources' and in the department office.",
+    "source": "CS Dept"
+  },
+  {
+    "id": 6,
+    "title": "Hostel Mess",
+    "question": "How can I apply for hostel mess refund?",
+    "answer": "Contact mess manager at mess@college.edu and submit the refund form at Hostel Office.",
+    "source": "Hostel Office"
+  },
+  {
+    "id": 7,
+    "title": "Transport Bus Timings",
+    "question": "What are the college bus timings from main gate?",
+    "answer": "Buses depart at 07:30, 08:30, 13:30 and 17:00 from the main gate. See Transport noticeboard for routes.",
+    "source": "Transport"
+  },
+  {
+    "id": 8,
+    "title": "Placement Cell Contact",
+    "question": "Who is the placement officer?",
+    "answer": "Placement Officer: Mr. R. Patel — rpatel@college.edu — Office: Training & Placement, Block C.",
+    "source": "Placement Cell"
+  },
+  {
+    "id": 9,
+    "title": "Revaluation Form",
+    "question": "How to apply for revaluation of exam papers?",
+    "answer": "Fill the revaluation form available on the exam portal and pay the fee at Accounts. Deadline: 10 days after results.",
+    "source": "Exams Dept"
+  },
+  {
+    "id": 10,
+    "title": "Holiday Notice",
+    "question": "Is the college open on 15 August?",
+    "answer": "No — college will be closed on 15 August (Independence Day).",
+    "source": "Academic Calendar"
+  },
+  {
+    "id": 11,
+    "title": "ID Card Issue",
+    "question": "I lost my college ID card — what to do?",
+    "answer": "Report to Admin Office and apply for a duplicate ID. Charge: ₹100.",
+    "source": "Admin Office"
+  },
+  {
+    "id": 12,
+    "title": "Research Lab Access",
+    "question": "How to get access to the AI research lab?",
+    "answer": "Request lab access from your department head and complete the safety induction form.",
+    "source": "CS Dept"
+  },
+  {
+    "id": 13,
+    "title": "Internship Credits",
+    "question": "Does internship count as credits?",
+    "answer": "Industry internships may count for credits if approved by the department and with an official certificate.",
+    "source": "Academic Rules"
+  },
+  {
+    "id": 14,
+    "title": "Scholarship Application",
+    "question": "How to apply for merit scholarship?",
+    "answer": "Scholarship application forms are available online; attach mark sheets and recommendation letter.",
+    "source": "Scholarships Office"
+  },
+  {
+    "id": 15,
+    "title": "Exam Admit Card",
+    "question": "Where to download my exam admit card?",
+    "answer": "Download admit cards from the Student Portal -> Exams -> Admit Card.",
+    "source": "Exams Portal"
+  },
+  {
+    "id": 16,
+    "title": "Counseling Services",
+    "question": "Is there a counselor available on campus?",
+    "answer": "Yes — Student Counseling Center, Block D. Email counseling@college.edu to book an appointment.",
+    "source": "Student Affairs"
+  },
+  {
+    "id": 17,
+    "title": "Lab Reservation",
+    "question": "How to reserve the electronics lab for project work?",
+    "answer": "Fill lab reservation form on the department portal; approval from lab in-charge required.",
+    "source": "Dept Portal"
+  },
+  {
+    "id": 18,
+    "title": "COVID Guidelines",
+    "question": "What are the current COVID guidelines for campus?",
+    "answer": "Masking optional; follow updated notices from Health Office for any changes.",
+    "source": "Health Office"
+  },
+  {
+    "id": 19,
+    "title": "Exam Result Date",
+    "question": "When will the semester results be declared?",
+    "answer": "Results are typically declared 4—6 weeks after the exam. Check result portal for exact dates.",
+    "source": "Exams Dept"
+  },
+  {
+    "id": 20,
+    "title": "Fee Concession",
+    "question": "Are fee concessions available for economically weaker students?",
+    "answer": "Yes — submit income certificate and apply at Accounts. Documents required listed on website.",
+    "source": "Accounts"
+  },
+  {
+    "id": 21,
+    "title": "Workshop Registration",
+    "question": "How to register for the AI workshop on campus?",
+    "answer": "Register via the Events page; limited seats — first-come first-served.",
+    "source": "Events"
+  },
+  {
+    "id": 22,
+    "title": "Attendance Policy",
+    "question": "What is the minimum attendance required for exams?",
+    "answer": "Minimum 75% attendance required to be eligible for term exams.",
+    "source": "Academic Rules"
+  },
+  {
+    "id": 23,
+    "title": "Guest Lecture",
+    "question": "How to invite a guest lecturer?",
+    "answer": "Contact HoD with details of the speaker, topic, and preferred dates. Approval from Dean required.",
+    "source": "Departments"
+  },
+  {
+    "id": 24,
+    "title": "Computer Lab Hours",
+    "question": "When is the computer lab open for students?",
+    "answer": "Computer lab open Mon-Fri 09:00-18:00 and Sat 09:00-13:00.",
+    "source": "IT Dept"
+  },
+  {
+    "id": 25,
+    "title": "Payment Methods",
+    "question": "Can I pay fees online?",
+    "answer": "Yes — fees can be paid online via the Student Portal using netbanking, cards, or UPI.",
+    "source": "Accounts"
+  },
+  {
+    "id": 26,
+    "title": "Exam Centers",
+    "question": "Where are external exam centers located?",
+    "answer": "External exam centers are listed on the exam portal under 'Centres'.",
+    "source": "Exams Portal"
+  },
+  {
+    "id": 27,
+    "title": "Project Submission",
+    "question": "What is the project submission format?",
+    "answer": "Submit project report (PDF) and source code (zip) via the department LMS before deadline.",
+    "source": "Dept Guidelines"
+  },
+  {
+    "id": 28,
+    "title": "Club Registration",
+    "question": "How to start a new student club?",
+    "answer": "Write a proposal, get 10 student signatures, and submit to Student Affairs for approval.",
+    "source": "Student Affairs"
+  },
+  {
+    "id": 29,
+    "title": "Hostel Complaints",
+    "question": "How to file a hostel maintenance complaint?",
+    "answer": "Use the Hostel Maintenance form on the hostel portal or email hostel-support@college.edu.",
+    "source": "Hostel Office"
+  },
+  {
+    "id": 30,
+    "title": "Exam Makeup",
+    "question": "Can I apply for makeup exam?",
+    "answer": "Makeup exams allowed for medical emergencies with valid certificate. Apply to Exams Dept.",
+    "source": "Exams Dept"
+  }
+]

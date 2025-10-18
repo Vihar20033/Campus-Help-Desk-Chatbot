@@ -1,0 +1,8 @@
+streamlit>=1.20
+sentence-transformers>=2.2.2
+transformers>=4.35
+torch>=1.13; platform_system != "Windows"
+faiss-cpu>=1.7.4; platform_system != "Windows"
+scikit-learn
+pandas
+python-dotenv

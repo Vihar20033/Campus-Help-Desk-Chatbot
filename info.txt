@@ -1,0 +1,27 @@
+Pre Trained NLP model - all-MiniLM-L6-v2
+
+The model converts each sentence into a 384-dimensional vector.
+    Then we compute cosine similarity between the two vectors.
+
+    The value ranges between -1 and 1
+
+        1 → sentences are very similar
+        0 → not related
+        -1 → completely opposite meanings
+
+The printed number shows how semantically similar both sentences are.
+
+It performs:
+
+Tokenization → breaks your text into smaller word-pieces or tokens.
+
+Transformer encoding → passes these tokens through a Transformer architecture (based on BERT / MiniLM) to capture contextual meaning.
+
+Pooling → combines token representations into a single fixed-length vector (usually 384 dimensions).
+
+That final vector is your embedding — it captures semantic meaning, not just keywords.
+
+
+Semantic search (this code)
+Use FAISS or NumPy to compare vectors and find the most similar ones
+❌ No direct NLP — only mathematical similarity search

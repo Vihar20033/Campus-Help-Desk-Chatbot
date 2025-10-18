@@ -1,0 +1,31 @@
+id,title,question,answer,keywords,source
+1,Exam Registration,When is the exam registration deadline?,The exam registration deadline is 2025-11-20. Please submit via the portal.,exam registration;deadline,Academic Calendar
+2,Data Mining Timetable,When is Data Mining class for BTech-CS semester 6?,Data Mining: Monday 09:00-10:00 in A-12 (Prof. A).,data mining;timetable,BTech Timetable
+3,Fees Office Hours,Where can I pay the tuition fees?,"Visit Fees Office (Block B, 2nd floor). Office hours: Mon-Fri 10:00-16:00.",fees;payments,Fees Dept
+4,Library Timing,What are the library opening hours?,Library is open Mon-Sat 08:00-20:00. Closed on Sundays and public holidays.,library;hours,Library
+5,Exam Syllabus,Where can I find the syllabus for Algorithms course?,Syllabus for Algorithms is available on the course portal under 'Resources' and in the department office.,syllabus;algorithms,CS Dept
+6,Hostel Mess,How can I apply for hostel mess refund?,Contact mess manager at mess@college.edu and submit the refund form at Hostel Office.,hostel;mess;refund,Hostel Office
+7,Transport Bus Timings,What are the college bus timings from main gate?,"Buses depart at 07:30, 08:30, 13:30 and 17:00 from the main gate. See Transport noticeboard for routes.",bus;transport;timings,Transport
+8,Placement Cell Contact,Who is the placement officer?,"Placement Officer: Mr. R. Patel — rpatel@college.edu — Office: Training & Placement, Block C.",placements;contact,Placement Cell
+9,Revaluation Form,How to apply for revaluation of exam papers?,Fill the revaluation form available on the exam portal and pay the fee at Accounts. Deadline: 10 days after results.,revaluation;exam,Exams Dept
+10,Holiday Notice,Is the college open on 15 August?,No — college will be closed on 15 August (Independence Day).,holiday;15 august,Academic Calendar
+11,ID Card Issue,I lost my college ID card — what to do?,Report to Admin Office and apply for a duplicate ID. Charge: ₹100.,id card;duplicate,Admin Office
+12,Research Lab Access,How to get access to the AI research lab?,Request lab access from your department head and complete the safety induction form.,lab access;ai lab,CS Dept
+13,Internship Credits,Does internship count as credits?,Industry internships may count for credits if approved by the department and with an official certificate.,internship;credits,Academic Rules
+14,Scholarship Application,How to apply for merit scholarship?,Scholarship application forms are available online; attach mark sheets and recommendation letter.,scholarship;merit,Scholarships Office
+15,Exam Admit Card,Where to download my exam admit card?,Download admit cards from the Student Portal -> Exams -> Admit Card.,admit card;exam,Exams Portal
+16,Counseling Services,Is there a counselor available on campus?,"Yes — Student Counseling Center, Block D. Email counseling@college.edu to book an appointment.",counseling;mental health,Student Affairs
+17,Lab Reservation,How to reserve the electronics lab for project work?,Fill lab reservation form on the department portal; approval from lab in-charge required.,lab reservation;electronics,Dept Portal
+18,COVID Guidelines,What are the current COVID guidelines for campus?,Masking optional; follow updated notices from Health Office for any changes.,covid;guidelines,Health Office
+19,Exam Result Date,When will the semester results be declared?,Results are typically declared 4—6 weeks after the exam. Check result portal for exact dates.,results;declaration,Exams Dept
+20,Fee Concession,Are fee concessions available for economically weaker students?,Yes — submit income certificate and apply at Accounts. Documents required listed on website.,fee concession;forms,Accounts
+21,Workshop Registration,How to register for the AI workshop on campus?,Register via the Events page; limited seats — first-come first-served.,workshop;registration,Events
+22,Attendance Policy,What is the minimum attendance required for exams?,Minimum 75% attendance required to be eligible for term exams.,attendance;policy,Academic Rules
+23,Guest Lecture,How to invite a guest lecturer?,"Contact HoD with details of the speaker, topic, and preferred dates. Approval from Dean required.",guest lecture;invite,Departments
+24,Computer Lab Hours,When is the computer lab open for students?,Computer lab open Mon-Fri 09:00-18:00 and Sat 09:00-13:00.,computer lab;hours,IT Dept
+25,Payment Methods,Can I pay fees online?,"Yes — fees can be paid online via the Student Portal using netbanking, cards, or UPI.",payment;online,Accounts
+26,Exam Centers,Where are external exam centers located?,External exam centers are listed on the exam portal under 'Centres'.,exam centers;locations,Exams Portal
+27,Project Submission,What is the project submission format?,Submit project report (PDF) and source code (zip) via the department LMS before deadline.,project submission;format,Dept Guidelines
+28,Club Registration,How to start a new student club?,"Write a proposal, get 10 student signatures, and submit to Student Affairs for approval.",club registration;student clubs,Student Affairs
+29,Hostel Complaints,How to file a hostel maintenance complaint?,Use the Hostel Maintenance form on the hostel portal or email hostel-support@college.edu.,hostel;complaint,Hostel Office
+30,Exam Makeup,Can I apply for makeup exam?,Makeup exams allowed for medical emergencies with valid certificate. Apply to Exams Dept.,makeup exam;medical,Exams Dept
